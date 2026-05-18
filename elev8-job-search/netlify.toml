@@ -1,0 +1,23 @@
+# Netlify configuration for Elev8 Job Search.
+# This is a static site — no build step is required.
+# If deploying this subdirectory as its own Netlify site, set the
+# site's "Base directory" to elev8-job-search in the Netlify UI.
+
+[build]
+  publish = "."
+  command = ""
+
+# Security headers applied to every response.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+
+# Long-lived caching for static brand assets.
+[[headers]]
+  for = "/favicon.svg"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"

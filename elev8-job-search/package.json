@@ -1,0 +1,19 @@
+{
+  "name": "elev8-job-search",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Elev8 Job Search — candidate readiness, career mobility, and recruiter representation landing page.",
+  "scripts": {
+    "dev": "npx --yes serve@latest .",
+    "start": "npx --yes serve@latest .",
+    "build": "echo \"Static site — no build step required.\""
+  },
+  "keywords": [
+    "elev8",
+    "job-search",
+    "candidate-readiness",
+    "recruiter-representation",
+    "netlify"
+  ],
+  "license": "UNLICENSED"
+}
